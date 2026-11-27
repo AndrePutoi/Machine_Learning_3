@@ -1,0 +1,13 @@
+galeria neutra,view,top1 identidade
+mesma sessão,pixels,0.6666666666666666
+mesma sessão,pca,0.6617647058823529
+mesma sessão,hog,0.8362745098039216
+mesma sessão,lbp,0.6457516339869281
+mesma sessão,facenet,0.9509803921568627
+mesma sessão,dino,0.5183006535947713
+outra sessão,pixels,0.17320261437908496
+outra sessão,pca,0.17679738562091504
+outra sessão,hog,0.30196078431372547
+outra sessão,lbp,0.12679738562091503
+outra sessão,facenet,0.8754901960784314
+outra sessão,dino,0.21405228758169934

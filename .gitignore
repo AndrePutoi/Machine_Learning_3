@@ -1,0 +1,19 @@
+# ambiente e IDE
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# dados (o README explica como obter/extrair)
+data/AR_jpg/
+data/raw/*
+!data/raw/.gitkeep
+
+# caches e saídas intermédias de reexecução
+results/cache_*
+analysis_run_reexec.ipynb
+*_backup*.ipynb

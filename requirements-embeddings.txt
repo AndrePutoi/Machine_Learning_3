@@ -1,0 +1,6 @@
+# Opcional: só para features.deep_embeddings (§5b do notebook). Versões testadas (Python 3.10).
+# facenet-pytorch exige torch<2.3, o que obriga a transformers 4.x (o 5.x pede torch>=2.6).
+torch==2.2.2
+torchvision==0.17.2
+transformers==4.44.2
+facenet-pytorch

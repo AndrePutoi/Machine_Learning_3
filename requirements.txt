@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+scikit-image
+pillow
+minisom
+ipykernel
+nbformat
+nbconvert
